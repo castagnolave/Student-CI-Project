@@ -6,7 +6,7 @@ from calculator import add_numbers, subtract_numbers, multiply_numbers, divide_n
 class TestCalculator(unittest.TestCase):
 
     def test_add(self):
-        self.assertEqual(add_numbers(2, 3), 6)
+        self.assertEqual(add_numbers(2, 3), 5)
 
     def test_add_negative(self):
         self.assertEqual(add_numbers(-2, -3), -5)
